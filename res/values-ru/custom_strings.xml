@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     PixelOS alioth local translation (RU).
+
+     Upstream (LineageOS/PixelOS) ships no values-ru variant of custom_strings.xml at all,
+     in any language: this is a local stopgap so the "Spoofing" screen and the rest of this
+     file aren't English-only on our build. Drop this file (or individual entries) once
+     upstream/crowdin ships an official RU translation for the same string names.
+
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Дополнительно</string>
+    <string name="advanced_keyboard_settings_title">Расширенные настройки</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Отладка от имени root</string>
+    <string name="adb_enable_summary_root">Разрешить запуск отладки Android от имени root</string>
+
+    <string name="show_dev_countdown_cm">{count, plural,
+      one   {Остался # шаг до включения настроек для разработчиков.}
+      few   {Осталось # шага до включения настроек для разработчиков.}
+      many  {Осталось # шагов до включения настроек для разработчиков.}
+      other {Осталось # шага до включения настроек для разработчиков.}
+    }</string>
+    <string name="show_dev_on_cm">Теперь у вас включены настройки для разработчиков!</string>
+    <string name="show_dev_already_cm">Не нужно, у вас уже включены настройки для разработчиков.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Нажатие для сна</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Двойное нажатие на строку состояния или экран блокировки выключает экран</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">Использовать VPN для подключённых устройств</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Если на этом устройстве используется VPN, все устройства, подключённые к точке доступа, будут использовать тот же VPN</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Перемешивать раскладку</string>
+    <string name="unlock_scramble_pin_layout_summary">Перемешивать расположение цифр PIN-кода при разблокировке устройства</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Чистый чёрный</string>
+    <string name="berry_black_theme_summary">Чисто чёрный фон для тёмной темы</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Использовать A-GPS</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Загружать данные спутниковой поддержки из интернета, что может значительно улучшить скорость запуска GPS. Для экстренных вызовов A-GPS разрешён всегда.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Тип</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">Состояние</string>
+    <string name="battery_health_good">Хорошее</string>
+    <string name="battery_health_overheat">Перегрев</string>
+    <string name="battery_health_dead">Истощена</string>
+    <string name="battery_health_over_voltage">Повышенное напряжение</string>
+    <string name="battery_health_unspecified_failure">Неустановленная неисправность</string>
+    <string name="battery_health_cold">Переохлаждение</string>
+    <string name="battery_health_unknown">Неизвестно</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Температура</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Напряжение</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d мА·ч</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Номинальная ёмкость</string>
+    <string name="battery_design_capacity_summary">%1$d мА·ч</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Максимальная ёмкость</string>
+    <string name="battery_maximum_capacity_summary">%1$d мА·ч (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Внимание: эта опция может работать некорректно или привести к потере данных, поэтому не рекомендуется!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Скопировано в буфер обмена</string>
+    <string name="longpress_to_clipboard">Долгое нажатие для копирования</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Информация о радиомодуле</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Всплывающие уведомления</string>
+    <string name="heads_up_notifications_enabled_summary">Показывать приоритетные уведомления в небольшом плавающем окне</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">Оптимизировать экран в зависимости от времени суток и освещения, чтобы улучшить читаемость и снизить усталость глаз</string>
+    <string name="live_display_mode">Режим экрана</string>
+    <string name="live_display_color_temperature_title">Цветовая температура</string>
+    <string name="live_display_color_temperature_summary">День: <xliff:g id="day_temperature">%1$d</xliff:g>K  Ночь: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">День</string>
+    <string name="live_display_night">Ночь</string>
+    <string name="live_display_outdoor_mode_title">Автоматический уличный режим</string>
+    <string name="live_display_outdoor_mode_summary">Автоматически увеличивать яркость и насыщенность при ярком солнечном свете</string>
+    <string name="live_display_anti_flicker_title">Защита от мерцания</string>
+    <string name="live_display_anti_flicker_summary">Предотвращает заметное мерцание и снижает усталость глаз при слабом освещении. Может ухудшить точность цветопередачи и повлиять на отображение некоторых элементов.</string>
+    <string name="live_display_low_power_title">Снижение энергопотребления</string>
+    <string name="live_display_low_power_summary">Настроить экран для минимального энергопотребления без ухудшения качества</string>
+    <string name="live_display_enhance_color_title">Улучшение цветов</string>
+    <string name="live_display_enhance_color_summary">Улучшить насыщенность тонов кожи, пейзажей и других изображений</string>
+    <string name="live_display_color_profile_title">Цветовой профиль</string>
+    <string name="live_display_color_profile_standard_title">Стандартный</string>
+    <string name="live_display_color_profile_standard_summary">Точные цвета и яркие белые оттенки</string>
+    <string name="live_display_color_profile_natural_title">Естественный</string>
+    <string name="live_display_color_profile_natural_summary">Реалистичные цвета и тона кожи</string>
+    <string name="live_display_color_profile_dynamic_title">Динамический</string>
+    <string name="live_display_color_profile_dynamic_summary">Усиленные цвета и яркие белые оттенки</string>
+    <string name="live_display_color_profile_cinema_title">Кино</string>
+    <string name="live_display_color_profile_cinema_summary">Точная цветопередача для видео</string>
+    <string name="live_display_color_profile_astronomy_title">Астрономия</string>
+    <string name="live_display_color_profile_astronomy_summary">Глубокий красный для сохранения ночного зрения</string>
+    <string name="live_display_color_profile_photography_title">Фотография</string>
+    <string name="live_display_color_profile_photography_summary">Точная цветопередача для фотографий</string>
+    <string name="live_display_color_profile_basic_title">Базовый</string>
+    <string name="live_display_color_profile_basic_summary">Использовать экран без калибровки</string>
+    <string name="live_display_color_profile_adaptive_title">Адаптивный</string>
+    <string name="live_display_color_profile_adaptive_summary">Цвета подстраиваются под окружающее освещение</string>
+    <string name="live_display_color_profile_reading_title">Чтение</string>
+    <string name="live_display_color_profile_reading_summary">Более тёплые цвета для снижения усталости глаз</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Цвета, точно соответствующие пространству sRGB</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Цвета, точно соответствующие пространству DCI-P3</string>
+    <string name="live_display_reading_mode_title">Режим чтения</string>
+    <string name="live_display_reading_mode_summary">Чёрно-белый режим для длительного чтения</string>
+    <string name="color_calibration_title">Калибровка цвета</string>
+    <string name="color_calibration_summary">Калибровка цветов экрана</string>
+    <string name="color_red_title">Красный</string>
+    <string name="color_green_title">Зелёный</string>
+    <string name="color_blue_title">Синий</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Настройка изображения</string>
+    <string name="picture_adjustment_summary">Настройка оттенка, насыщенности, интенсивности и контраста</string>
+    <string name="adj_hue_title">Оттенок</string>
+    <string name="adj_saturation_title">Насыщенность</string>
+    <string name="adj_intensity_title">Интенсивность</string>
+    <string name="adj_contrast_title">Контраст</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Повышенная чувствительность сенсора</string>
+    <string name="high_touch_sensitivity_summary">Увеличить чувствительность сенсорного экрана для использования в перчатках</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Наведение на экран</string>
+    <string name="touchscreen_hovering_summary">Позволяет наводить на экран, как мышью, в браузерах, удалённых рабочих столах и т.д.</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Высокая частота опроса сенсора</string>
+    <string name="high_touch_polling_rate_summary">Увеличить частоту опроса сенсорного экрана</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Контроль зарядки</string>
+    <string name="charging_control_summary">Настройка расписания и ограничений зарядки аккумулятора</string>
+    <string name="charging_control_enable_title">Включить контроль зарядки</string>
+    <string name="charging_control_mode_title">Режим зарядки</string>
+    <string name="charging_control_mode_auto_title">Автоматическое расписание</string>
+    <string name="charging_control_mode_auto_summary">Автоматически определять время начала зарядки на основе установленных будильников</string>
+    <string name="charging_control_mode_custom_title">Своё расписание</string>
+    <string name="charging_control_mode_custom_summary">Задать целевое время полной зарядки</string>
+    <string name="charging_control_mode_limit_title">Ограничение зарядки</string>
+    <string name="charging_control_mode_limit_summary">Ограничить зарядку определённым процентом</string>
+    <string name="charging_control_start_time_title">Время начала</string>
+    <string name="charging_control_start_time_summary">Контроль зарядки активируется, если зарядка начата после %s</string>
+    <string name="charging_control_target_time_title">Целевое время полной зарядки</string>
+    <string name="charging_control_target_time_summary">Аккумулятор будет полностью заряжен к %s</string>
+    <string name="charging_control_limit_title">Ограничение</string>
+    <string name="charging_control_limit_summary">Текущее ограничение: %d%%</string>
+    <string name="reset">Сбросить</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Найдите сканер отпечатков на передней панели планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Найдите сканер отпечатков на передней панели устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Найдите сканер отпечатков на передней панели телефона.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Найдите сканер отпечатков на задней панели планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Найдите сканер отпечатков на задней панели устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Найдите сканер отпечатков на задней панели телефона.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Найдите сканер отпечатков сбоку планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Найдите сканер отпечатков сбоку устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Найдите сканер отпечатков сбоку телефона.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Коснитесь сканера на передней панели планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Коснитесь сканера на передней панели устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Коснитесь сканера на передней панели телефона.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Коснитесь сканера на задней панели планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Коснитесь сканера на задней панели устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Коснитесь сканера на задней панели телефона.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Коснитесь сканера сбоку планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Коснитесь сканера сбоку устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Коснитесь сканера сбоку телефона.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Выберите размер графического ключа</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Показывать ошибку ввода узора</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Показывать точки узора</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Настройки поворота экрана</string>
+    <string name="display_rotation_enabled">Автоповорот включён</string>
+    <string name="display_rotation_disabled">Автоповорот выключен</string>
+    <string name="display_rotation_unit">градусов</string>
+    <string name="display_rotation_category_title">Режимы поворота</string>
+    <string name="display_rotation_0_title">0 градусов</string>
+    <string name="display_rotation_90_title">90 градусов</string>
+    <string name="display_rotation_180_title">180 градусов</string>
+    <string name="display_rotation_270_title">270 градусов</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Разовая авто-яркость</string>
+    <string name="auto_brightness_one_shot_summary">Настройка яркости будет происходить только в момент включения экрана</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">Умный 5G</string>
+    <string name="smart_5g_summary">Автоматически переключаться между 5G и 4G для снижения расхода батареи</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Меню питания</string>
+    <string name="lockscreen_enable_power_menu_summary">Разрешить доступ к меню питания на защищённом экране блокировки</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Быстрый фонарик</string>
+    <string name="power_button_torch_summary">Долгое нажатие кнопки питания при выключенном экране включает фонарик</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Управление воспроизведением</string>
+    <string name="volume_button_music_control_summary">Долгое нажатие кнопок громкости при выключенном экране переключает треки</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Циклическое переключение режимов</string>
+    <string name="prevent_ringing_option_cycle_summary">Вкл. (циклическое переключение режимов)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Пробуждение при подключении</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Включать экран при подключении или отключении источника питания</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Игнорировать флаги защиты окон</string>
+    <string name="ignore_window_secure_summary">Снимает ограничения на скриншоты и запись экрана для всех приложений. Может быть удобно в некоторых случаях, но может привести к утечке приватных данных.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Вибрация во время звонка</string>
+    <string name="incall_vibrate_connect_title">Вибрация при соединении</string>
+    <string name="incall_vibrate_call_wait_title">Вибрация при ожидании вызова</string>
+    <string name="incall_vibrate_disconnect_title">Вибрация при завершении звонка</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Показывать Ambient</string>
+    <string name="doze_gesture_ambient_summary">Показывать Ambient Display вместо полного пробуждения экрана</string>
+    <string name="gesture_wake_ambient">Показать Ambient</string>
+    <string name="gesture_wake">Полностью разбудить</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Ambient-дисплей</string>
+    <string name="doze_enabled_summary">Включить функциональность пакета doze</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Частота обновления</string>
+    <string name="refresh_rate_summary_vrr_off">%d Гц</string>
+    <string name="refresh_rate_summary_vrr_on">%d Гц (адаптивная)</string>
+    <string name="refresh_rate_vrr_title">Адаптивная частота обновления</string>
+    <string name="refresh_rate_vrr_summary">Автоматически снижать частоту обновления при простое экрана для экономии энергии. На некоторых экранах может вызывать мерцание или смещение цвета</string>
+    <string name="refresh_rate_footer">Более высокая частота обновления делает изображение более плавным, но увеличивает расход энергии</string>
+    <string name="keywords_refresh_rate">частота, обновления, плавность, пиковая, 60гц, 90гц, 120гц, 144гц, 165гц</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Снижать частоту обновления</string>
+    <string name="battery_saver_refresh_rate_summary">Использовать частоту обновления 60 Гц для экономии энергии при включённом режиме энергосбережения</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Позволяет включать или отключать адаптивную батарею, которая оптимизирует расход заряда приложениями на основе паттернов использования телефона для продления работы от батареи.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Включена ли адаптивная батарея для оптимизации расхода заряда на основе паттернов использования приложений.</string>
+    <string name="adaptive_battery_switch_title">Использовать адаптивную батарею</string>
+    <string name="basic_battery_saver_title">Стандартный режим энергосбережения</string>
+    <string name="basic_battery_saver_summary">Ограничивает визуальные эффекты и фоновую активность. Включает тёмную тему, если она ещё не включена.</string>
+    <string name="basic_battery_saver_purpose">Включает стандартный режим энергосбережения, который ограничивает визуальные эффекты и фоновую активность</string>
+    <string name="battery_saver_reminder_category">Напоминания</string>
+    <string name="battery_saver_reminder_switch_title">Напоминания об энергосбережении</string>
+    <string name="battery_saver_reminder_switch_summary">Получать напоминания при низком заряде батареи</string>
+    <string name="battery_saver_schedule_category">Расписание</string>
+    <string name="battery_saver_schedule_switch_title">Включать по уровню заряда</string>
+    <string name="battery_saver_schedule_switch_summary">Режим энергосбережения включается при снижении заряда до установленного уровня</string>
+    <string name="battery_saver_schedule_purpose">Позволяет настраивать расписание режима энергосбережения: автоматическое включение по проценту заряда и отключение после зарядки, а также управлять напоминаниями о низком заряде.</string>
+    <string name="battery_schedule_title">Расписание и напоминания</string>
+    <string name="battery_schedule_summary">Управление тем, когда включается режим энергосбережения</string>
+    <string name="extreme_battery_saver_title">Экстремальный режим энергосбережения</string>
+    <string name="extreme_battery_saver_summary">Включает все изменения, перечисленные выше. Также приостанавливает второстепенные приложения и их уведомления.</string>
+    <string name="extreme_battery_saver_purpose">Включает экстремальный режим энергосбережения, который приостанавливает второстепенные приложения и уведомления</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Получать ли напоминания-уведомления при низком заряде батареи</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Сканер отпечатков при выключенном экране</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Позволяет разблокировать телефон при выключенном экране.\nВключение может приводить к случайным пробуждениям.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Скрытая сеть</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Имя вашей точки доступа не будет отображаться в списке доступных сетей Wi-Fi.</string>
+    <string name="wifi_hotspot_client_manager_title">Подключённые устройства</string>
+    <string name="wifi_hotspot_client_manager_summary">Просмотр и управление устройствами, подключёнными к точке доступа</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Просмотр устройств, подключённых к точке доступа</string>
+    <string name="wifi_hotspot_client_limit_title">Лимит подключённых устройств</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Заблокированные устройства</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Подключённые устройства</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Заблокировать устройство</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Это действие отключит устройство «<xliff:g id="device_name">%1$s</xliff:g>» от точки доступа и добавит его в чёрный список</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Разблокировать устройство</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Устройство «<xliff:g id="device_name">%1$s</xliff:g>» сможет подключаться к этой точке доступа</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Нет доступных клиентов. Подключённые и заблокированные устройства будут отображаться здесь.</string>
+
+    <!-- Status bar -->
+    <string name="icon_manager_title">Строка состояния</string>
+    <string name="icon_manager_summary">Управление видимостью значков строки состояния</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Полноэкранные приложения</string>
+    <string name="display_cutout_force_fullscreen_summary">Принудительно заставлять приложения игнорировать вырез экрана</string>
+    <string name="app_list_search">Поиск</string>
+    <string name="app_list_search_apps">Поиск приложений</string>
+    <string name="app_list_loading">Загрузка приложений…</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Звук скриншота</string>
+
+     <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">Включить расширенную перезагрузку</string>
+    <string name="global_actions_advanced_reboot_summary">Показывать в меню питания пункты восстановления и загрузчика</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Скриншот тремя пальцами</string>
+    <string name="three_finger_gesture_summary">Проведите тремя пальцами вниз для создания скриншота</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Монитор сетевого трафика</string>
+    <string name="network_traffic_settings_summary">Показывать текущую скорость сети в строке состояния</string>
+    <string name="network_traffic_mode_title">Режим отображения</string>
+    <string name="network_traffic_mode_disable">Отключено</string>
+    <string name="network_traffic_mode_up">Только отдача</string>
+    <string name="network_traffic_mode_down">Только приём</string>
+    <string name="network_traffic_mode_all">Приём и отдача</string>
+    <string name="network_traffic_autohide">Автоскрытие</string>
+    <string name="network_traffic_autohide_summary">Скрывать монитор трафика при отсутствии активности</string>
+    <string name="network_traffic_units_title">Единицы измерения трафика</string>
+    <string name="network_traffic_units_kilobits">Килобиты в секунду (Кбит/с)</string>
+    <string name="network_traffic_units_megabits">Мегабиты в секунду (Мбит/с)</string>
+    <string name="network_traffic_units_kilobytes">Килобайты в секунду (КБ/с)</string>
+    <string name="network_traffic_units_megabytes">Мегабайты в секунду (МБ/с)</string>
+    <string name="network_traffic_units_auto">Автоматически (КБ/с или МБ/с)</string>
+
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Очистить запрос</string>
+    <string name="language_picker_page">Страница выбора языка</string>
+    <string name="search_region">Поиск регионов</string>
+    <string name="search_region_page">Страница поиска региона</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">приостановить анимацию</string>
+
+    <!-- System Updates -->
+    <string name="play_application_detail_indication_summary">Проверить наличие обновлений</string>
+    <string name="play_application_update_entry_title">Обновления приложений</string>
+    <string name="software_update_banner_checking">Проверка наличия обновлений…</string>
+    <string name="software_update_banner_up_to_date">Ваше устройство обновлено</string>
+    <string name="software_update_banner_update_available">Доступны обновления</string>
+    <string name="software_update_can_be_updated_header">Сделайте свой Pixel ещё лучше</string>
+    <string name="software_update_entry_title">Обновления ПО</string>
+    <string name="software_update_pending_update_summary">Ожидает установки обновление</string>
+    <string name="software_update_settings_v2_purpose">Предоставляет единую панель для отслеживания и запуска обновлений операционной системы, компонентов Google Play и установленных приложений для обеспечения безопасности и производительности устройства.</string>
+    <string name="software_update_up_to_date_header">Ваш Pixel обновлён</string>
+    <string name="software_update_up_to_specific_date_summary">Обновлено до %1$s</string>
+    <string name="system_update_entry_title">Обновление системы</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Подмена данных</string>
+    <string name="spoofing_summary">Play Integrity, идентификация устройства и переопределения для приложений</string>
+    <string name="spoofing_integrity_category">Целостность</string>
+    <string name="spoofing_identity_category">Идентификация устройства</string>
+    <string name="spoofing_app_specific_category">Переопределения для отдельных приложений</string>
+    <string name="tricky_store_title">Аттестация</string>
+    <string name="tricky_store_summary">Keybox и приложения-цели для аттестации</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Поля отпечатка и сборки, передаваемые в DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Pixel Props</string>
+    <string name="spoofing_pixel_props_summary">Представлять выбранные приложения как Pixel</string>
+    <string name="spoofing_photos_title">Google Фото</string>
+    <string name="spoofing_photos_summary">Представлять Google Фото как Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Сбросить к значениям по умолчанию</string>
+    <string name="spoofing_reset_defaults_dialog_title">Сбросить настройки подмены?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Это очистит конфигурацию Play Integrity и переопределение патча безопасности, а также восстановит список целей по умолчанию. Keybox и переключатели включения сохранятся.</string>
+    <string name="spoofing_reset_defaults_confirm">Сбросить</string>
+    <string name="spoofing_reset_defaults_done">Настройки подмены сброшены</string>
+    <string name="pif_no_config">Конфигурация отсутствует</string>
+    <string name="pif_active_model">Активно: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Получить отпечаток Pixel</string>
+    <string name="pif_import">Импорт конфигурации</string>
+    <string name="pif_delete">Удалить конфигурацию</string>
+    <string name="pif_delete_title">Удалить конфигурацию?</string>
+    <string name="pif_delete_message">Сохранённый отпечаток будет удалён.</string>
+    <string name="pif_imported">Конфигурация импортирована</string>
+    <string name="pif_fetched_model">Получен отпечаток для <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Очистить данные Play Маркета?</string>
+    <string name="pif_wipe_playstore_message">Этот отпечаток лучше всего работает с новой сессией Play Маркета. Очистить данные приложения Play Маркет сейчас? Это выполнит выход из аккаунта и очистит локальный кэш и очередь загрузок.</string>
+    <string name="pif_wipe_confirm">Очистить данные</string>
+    <string name="pif_failed">Ошибка: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Неверный формат отпечатка</string>
+    <string name="pif_no_devices">Устройства не найдены</string>
+    <string name="pif_select_device">Выбрать устройство</string>
+    <string name="pif_recommended">Рекомендуется</string>
+    <string name="pif_advanced">Расширенная подмена</string>
+    <string name="pif_spoof_build_title">Подменять поля сборки</string>
+    <string name="pif_spoof_build_summary">Передавать поля Build из отпечатка в DroidGuard</string>
+    <string name="pif_spoof_props_title">Подменять системные свойства</string>
+    <string name="pif_spoof_props_summary">Передавать в DroidGuard build id, патч и идентичность продукта из отпечатка</string>
+    <string name="pif_spoof_provider_title">Подменять провайдер keystore</string>
+    <string name="pif_spoof_provider_summary">Отклонять запросы цепочки сертификатов DroidGuard. Отключите, если используется keybox</string>
+    <string name="pif_spoof_signature_title">Подменять подпись ROM</string>
+    <string name="pif_spoof_signature_summary">Экспериментальная подпись, передаваемая в DroidGuard</string>
+    <string name="pif_vending_finger_title">Отпечаток для Play Маркета</string>
+    <string name="pif_vending_finger_summary">Также передавать отпечаток в Play Маркет. Оставьте выключенным, если это не требуется</string>
+    <string name="pif_vending_finger_custom">Свой отпечаток для Play Маркета: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Подменять SDK Play Маркета</string>
+    <string name="pif_vending_sdk_summary">Передавать SDK 32 в Play Маркет. Никогда не повышается выше реального SDK. Оставьте выключенным, кроме как для тестирования</string>
+    <string name="pif_fields">Поля отпечатка</string>
+    <string name="pif_edit_value">Изменить <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">Значение не может быть пустым</string>
+    <string name="pif_value_integer">Должно быть целым числом</string>
+    <string name="ts_no_keybox">Keybox не установлен</string>
+    <string name="ts_keybox_installed">Keybox установлен</string>
+    <string name="ts_keybox_user">Keybox импортирован вами</string>
+    <string name="ts_import_keybox">Импорт keybox</string>
+    <string name="ts_delete_keybox">Удалить keybox</string>
+    <string name="ts_delete_keybox_title">Удалить keybox?</string>
+    <string name="ts_delete_keybox_message">Установленный keybox будет удалён.</string>
+    <string name="ts_keybox_imported">Keybox импортирован</string>
+    <string name="ts_wipe_playstore_message">Play Маркет кэширует результаты проверки целостности. Очистить его данные сейчас, чтобы новый keybox вступил в силу? Это выполнит выход из аккаунта и очистит локальный кэш и очередь загрузок.</string>
+    <string name="ts_keybox_deleted">Keybox удалён</string>
+    <string name="ts_targets">Приложения-цели</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> прил.</string>
+    <string name="ts_import_targets">Импорт списка целей</string>
+    <string name="ts_targets_imported">Список целей импортирован</string>
+    <string name="ts_patch">Переопределение патча безопасности</string>
+    <string name="ts_patch_summary_unset">Не задано. Аттестация использует патч устройства</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (старше года)</string>
+    <string name="ts_patch_custom">Патч по пакетам</string>
+    <string name="ts_patch_invalid">Используйте ГГГГ-ММ-ДД, шаблон ГГГГ-ММ-05 или блоки по пакетам</string>
+    <string name="ts_failed">Ошибка: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Режим цели</string>
+    <string name="ts_mode_off">Не выбрано целью</string>
+    <string name="ts_mode_auto">Авто</string>
+    <string name="ts_mode_leaf">Патч leaf-сертификата</string>
+    <string name="ts_mode_cert">Генерация сертификата</string>
+    <string name="ts_mode_skip">Пропустить</string>
+    <string name="pp_enable">Подменять Pixel Props</string>
+    <string name="pp_model">Представлять как</string>
+    <string name="pp_targets">Приложения-цели</string>
+    <string name="spoof_show_system">Показать системные приложения</string>
+    <string name="spoof_filter">Фильтр</string>
+    <string name="spoof_no_apps">Нет подходящих приложений</string>
+</resources>
