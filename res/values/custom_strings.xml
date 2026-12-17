@@ -492,4 +492,8 @@
     <string name="spoof_show_system">Show system apps</string>
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
+
+    <!-- Lock screen charging details -->
+    <string name="lockscreen_battery_info_title">Charging details</string>
+    <string name="lockscreen_battery_info_summary">Show charging power and battery temperature while charging</string>
 </resources>
