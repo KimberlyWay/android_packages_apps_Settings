@@ -509,4 +509,8 @@
     <string name="network_options_title">Options</string>
     <string name="network_traffic_autohide_title">Hide when inactive</string>
     <string name="network_traffic_autohide_summary">Hide when both upload and download speeds are below 1 KB/s</string>
+
+    <!-- Lock screen charging details -->
+    <string name="lockscreen_battery_info_title">Charging details</string>
+    <string name="lockscreen_battery_info_summary">Show charging power and battery temperature while charging</string>
 </resources>

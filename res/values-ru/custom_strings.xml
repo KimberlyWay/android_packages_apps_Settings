@@ -481,4 +481,8 @@
     <string name="spoof_show_system">Показать системные приложения</string>
     <string name="spoof_filter">Фильтр</string>
     <string name="spoof_no_apps">Нет подходящих приложений</string>
+
+    <!-- Lock screen charging details -->
+    <string name="lockscreen_battery_info_title">Сведения о зарядке</string>
+    <string name="lockscreen_battery_info_summary">Показывать мощность зарядки и температуру батареи</string>
 </resources>
