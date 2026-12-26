@@ -485,4 +485,37 @@
     <!-- Lock screen charging details -->
     <string name="lockscreen_battery_info_title">Сведения о зарядке</string>
     <string name="lockscreen_battery_info_summary">Показывать мощность зарядки и температуру батареи</string>
+
+    <!-- 17.2 -->
+    <string name="cert_overlay_title">Подмена сертифицированных свойств</string>
+    <string name="cert_overlay_summary">Данные сборки для Сервисов Google Play и Play Маркета. При изменении Сервисы Google Play перезапустятся</string>
+    <string name="pif_vending_finger_wipe_message">Play Маркет хранит прежний отпечаток в своих данных. Очистить данные Play Маркета, чтобы изменение вступило в силу? Вы выйдете из аккаунта в Play Маркете, а его кеш и очередь загрузок будут удалены.</string>
+    <string name="pixel_props_fetch_catalog">Сначала получите каталог отпечатков. Список моделей берётся из него.</string>
+    <string name="charging_optimization_footer_adaptive">Чтобы продлить срок службы батареи, адаптивная зарядка приостанавливает процесс и завершает его к следующему будильнику. Если будильник не установлен, устройство заряжается как обычно.</string>
+    <string name="charging_optimization_footer_limit">Это помогает продлить срок службы батареи. Зарядка останавливается на заданном уровне, пока устройство подключено к сети.</string>
+    <string name="charging_optimization_footer_manual">Действует сохранённое расписание зарядки. Если выбрать другой вариант, оно будет заменено.</string>
+    <string name="charging_optimization_footer_off">Чтобы продлить срок службы батареи, включите оптимизацию зарядки</string>
+    <string name="charging_optimization_illustration_description">Анимация оптимизации зарядки</string>
+    <string name="charging_optimization_mode_adaptive_summary">Зарядка до 100% завершится прямо перед следующим будильником</string>
+    <string name="charging_optimization_mode_adaptive_title">Адаптивная зарядка</string>
+    <string name="charging_optimization_mode_limit_summary">Устройство будет заряжаться только до <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="charging_optimization_mode_limit_title">Ограничить до <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="network_options_title">Параметры</string>
+    <string name="network_traffic_autohide_title">Скрывать при отсутствии трафика</string>
+    <string name="network_traffic_master_switch_title">Показывать индикатор трафика</string>
+    <string name="network_traffic_state_summary">Показывать скорость сети в строке состояния</string>
+    <string name="network_traffic_title">Индикатор сетевого трафика</string>
+    <string name="status_bar_icon_airplane_title">Режим полёта</string>
+    <string name="status_bar_icon_alarm_clock_title">Будильник</string>
+    <string name="status_bar_icon_bluetooth_title">Bluetooth</string>
+    <string name="status_bar_icon_cast_title">Трансляция</string>
+    <string name="status_bar_icon_ethernet_title">Ethernet</string>
+    <string name="status_bar_icon_headset_title">Гарнитура</string>
+    <string name="status_bar_icon_hotspot_title">Точка доступа</string>
+    <string name="status_bar_icon_managed_profile_title">Рабочий профиль</string>
+    <string name="status_bar_icon_mobile_title">Мобильный интернет</string>
+    <string name="status_bar_icon_rotate_title">Автоповорот экрана</string>
+    <string name="status_bar_icon_vpn_title">VPN</string>
+    <string name="status_bar_icon_wifi_title">Wi-Fi</string>
+    <string name="status_bar_icon_zen_title">Не беспокоить</string>
 </resources>
